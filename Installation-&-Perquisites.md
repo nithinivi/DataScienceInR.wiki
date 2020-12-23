@@ -15,7 +15,7 @@ Click on the icon
 
 <img src="https://docs.anaconda.com/_images/win-navigator1.png" width="348">
 
-It will take some time to initiate for the first time, so be patient. A click on the **Jupyter Notebook icon** will open your notebook in the default web browser.
+It will take some time to initiate for the at first, so be patient. A click on the **Jupyter Notebook icon** will open your notebook in the default web browser.
 
    <img src="https://miro.medium.com/max/933/1*3vmtBaUkAkEeNLskIiuL-Q.png" width="448">
 
